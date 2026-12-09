@@ -1,0 +1,32 @@
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.game-card {
+  width: 100%;
+  max-width: 480px;
+}
+
+.scrambled-word {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.5rem;
+  text-transform: uppercase;
+  background-color: #f1f5f9;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.hint-text {
+  font-size: 1rem;
+  color: #475569;
+}
+
+.min-msg {
+  min-height: 24px;
+}
+
+.timer-warning {
+  color: #dc3545;
+}
