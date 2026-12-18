@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Students Tracking</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-primary px-4">
+        <span class="navbar-brand mb-0 h1">Admin Dashboard</span>
+        <a href="index.html" class="btn btn-light btn-sm">Logout</a>
+    </nav>
+
+    <div class="container py-4">
+        <!-- Navigation Tabs -->
+        <ul class="nav nav-tabs mb-4" id="adminTabs" role="tablist">
+            <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#staff-details" type="button">Staffs Details</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#staff-attendance" type="button">Staffs Attendance</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#staff-salary" type="button">Staffs Salary</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#student-details" type="button">Students Details</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#student-attendance" type="button">Students Attendance</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#student-fees" type="button">Student Fees</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#timetable" type="button">Timetable &amp; Allocation</button></li>
+        </ul>
+
+        <div class="tab-content">
+            <!-- Staffs Details -->
+            <div class="tab-pane fade show active" id="staff-details">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Staffs Details</h5>
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-light">
+                                <tr><th>ID</th><th>Name</th><th>Department</th><th>Email</th><th>Phone</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>STF01</td><td>Dr. Alan Grant</td><td>Computer Science</td><td>alan@school.edu</td><td>9876543210</td></tr>
+                                <tr><td>STF02</td><td>Prof. Ellie Sattler</td><td>Mathematics</td><td>ellie@school.edu</td><td>9876543211</td></tr>
+                                <tr><td>STF03</td><td>Mr. Ian Malcolm</td><td>Physics</td><td>ian@school.edu</td><td>9876543212</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Staffs Attendance -->
+            <div class="tab-pane fade" id="staff-attendance">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Staffs Attendance</h5>
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-light">
+                                <tr><th>ID</th><th>Name</th><th>Present Days</th><th>Absent Days</th><th>Status Today</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>STF01</td><td>Dr. Alan Grant</td><td>22</td><td>1</td><td><span class="badge bg-success">Present</span></td></tr>
+                                <tr><td>STF02</td><td>Prof. Ellie Sattler</td><td>23</td><td>0</td><td><span class="badge bg-success">Present</span></td></tr>
+                                <tr><td>STF03</td><td>Mr. Ian Malcolm</td><td>20</td><td>3</td><td><span class="badge bg-danger">Absent</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Staffs Salary Details -->
+            <div class="tab-pane fade" id="staff-salary">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Staffs Salary Details</h5>
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-light">
+                                <tr><th>ID</th><th>Name</th><th>Basic Salary</th><th>Bonus</th><th>Total</th><th>Status</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>STF01</td><td>Dr. Alan Grant</td><td>$4,500</td><td>$300</td><td>$4,800</td><td><span class="badge bg-success">Paid</span></td></tr>
+                                <tr><td>STF02</td><td>Prof. Ellie Sattler</td><td>$4,200</td><td>$250</td><td>$4,450</td><td><span class="badge bg-success">Paid</span></td></tr>
+                                <tr><td>STF03</td><td>Mr. Ian Malcolm</td><td>$4,000</td><td>$200</td><td>$4,200</td><td><span class="badge bg-warning text-dark">Pending</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Students Details -->
+            <div class="tab-pane fade" id="student-details">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Students Details</h5>
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-light">
+                                <tr><th>Roll No</th><th>Name</th><th>Class</th><th>Email</th><th>Phone</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>STU101</td><td>John Doe</td><td>CS - A</td><td>john@student.edu</td><td>9123456780</td></tr>
+                                <tr><td>STU102</td><td>Jane Smith</td><td>CS - A</td><td>jane@student.edu</td><td>9123456781</td></tr>
+                                <tr><td>STU103</td><td>Alex Brown</td><td>CS - B</td><td>alex@student.edu</td><td>9123456782</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Students Attendance -->
+            <div class="tab-pane fade" id="student-attendance">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Students Attendance</h5>
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-light">
+                                <tr><th>Roll No</th><th>Name</th><th>Present</th><th>Total Classes</th><th>Percentage</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>STU101</td><td>John Doe</td><td>42</td><td>50</td><td>84%</td></tr>
+                                <tr><td>STU102</td><td>Jane Smith</td><td>47</td><td>50</td><td>94%</td></tr>
+                                <tr><td>STU103</td><td>Alex Brown</td><td>38</td><td>50</td><td>76%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Student Fees Details -->
+            <div class="tab-pane fade" id="student-fees">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Student Fees Details</h5>
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-light">
+                                <tr><th>Roll No</th><th>Name</th><th>Total Fee</th><th>Paid</th><th>Balance</th><th>Status</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>STU101</td><td>John Doe</td><td>$2,000</td><td>$1,500</td><td>$500</td><td><span class="badge bg-warning text-dark">Partial</span></td></tr>
+                                <tr><td>STU102</td><td>Jane Smith</td><td>$2,000</td><td>$2,000</td><td>$0</td><td><span class="badge bg-success">Paid</span></td></tr>
+                                <tr><td>STU103</td><td>Alex Brown</td><td>$2,000</td><td>$1,000</td><td>$1,000</td><td><span class="badge bg-danger">Due</span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timetable for Students & Staff Allocation -->
+            <div class="tab-pane fade" id="timetable">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title mb-3">Timetable for Students &amp; Staff Allocation</h5>
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-light">
+                                <tr><th>Day</th><th>9:00 - 10:00</th><th>10:00 - 11:00</th><th>11:15 - 12:15</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Monday</td><td>CS101 (Dr. Alan Grant)</td><td>MATH101 (Prof. Ellie Sattler)</td><td>PHY101 (Mr. Ian Malcolm)</td></tr>
+                                <tr><td>Tuesday</td><td>MATH101 (Prof. Ellie Sattler)</td><td>CS101 (Dr. Alan Grant)</td><td>Lab - CS101 (Dr. Alan Grant)</td></tr>
+                                <tr><td>Wednesday</td><td>PHY101 (Mr. Ian Malcolm)</td><td>CS101 (Dr. Alan Grant)</td><td>MATH101 (Prof. Ellie Sattler)</td></tr>
+                                <tr><td>Thursday</td><td>CS101 (Dr. Alan Grant)</td><td>PHY101 (Mr. Ian Malcolm)</td><td>Lab - PHY101 (Mr. Ian Malcolm)</td></tr>
+                                <tr><td>Friday</td><td>MATH101 (Prof. Ellie Sattler)</td><td>CS101 (Dr. Alan Grant)</td><td>Seminar (All Staff)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
